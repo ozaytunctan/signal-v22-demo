@@ -10,7 +10,7 @@ export const serverRoutes: ServerRoute[] = [
     renderMode: RenderMode.Server,// server side  tarafında
   },
   {
-    path:'parent',
+    path:'master',
     renderMode: RenderMode.Prerender, //SSG static site generation
   },
   {

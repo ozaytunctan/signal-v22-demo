@@ -19,8 +19,9 @@ export const routes: Routes = [
         .then((t) => t.DeliveryOptions),
   },
   {
-    path: 'parent',
-    loadComponent: () => import('./components/parent/parent'),
+    path: 'master',
+    loadComponent:()=>import('./components/master/master')//
+      .then((t) => t.Master),
   },
 
   {
